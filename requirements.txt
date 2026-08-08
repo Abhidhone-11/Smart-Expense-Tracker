@@ -1,0 +1,15 @@
+matplotlib
+reportlab
+tkcalendar
+
+Anyone who downloads your project can install everything with:
+
+pip install -r requirements.txt
+
+tkinter
+sqlite3
+os
+sys
+csv
+
+because they are part of Python's standard library (or provided with the normal Python installation).

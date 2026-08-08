@@ -1,0 +1,18 @@
+ID,Category,Amount,Date,Description
+1,Food,250.0,2026-07-29,Lunch
+3,Fa,150.0,2026-07-14,dj
+4,Food,250.0,2026-07-29,Lunch
+5,Food,250.0,2026-07-29,Lunch
+6,Food,250.0,2026-07-29,Lunch
+7,Travel,500.0,2026-07-30,Bus Ticket
+8,food,250.0,2026-07-29,lunch
+9,Travel,500.0,2026-07-30,Bus Ticket
+10,shopping,1200.0,2026-07-32,bages
+11,food,250.0,2026-07-30,bf
+12,2,323.0,23-32-23,afdgf
+13,"python -u ""c:\Users\Abhishek\Documents\ExpenseTracker\database.py""",234.0,4577-67-66,kjmfku
+14,Vehical,50000.0,2025-08-06,repair
+15,Food,600.0,2026-08-21,hotel
+16,Food,250.0,2026-07-29,Lunch
+17,Travel,500.0,2026-02-21,dinner
+18,Food,250.0,2026-07-30,breakfast
