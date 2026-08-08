@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build files
+build/
+dist/
+
+# Duplicate/old project
+ExpenseTracker_Final/
+
+# Generated data
+*.db
+*.csv
+*.pdf
+
+# PyInstaller
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Build files
+build/
+dist/
+
+# Duplicate/old project
+ExpenseTracker_Final/
+
+# Generated data
+*.db
+*.csv
+*.pdf
