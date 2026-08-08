@@ -1,22 +1,22 @@
 # Smart Expense Tracker
 
-A desktop application developed using Python, Tkinter, and SQLite to manage daily expenses.
+A Python-based desktop application for managing and analyzing personal expenses.
 
 ## Features
 
-- Add Expense
-- Update Expense
-- Delete Expense
-- Search Expense
-- Dashboard
-- Pie Chart
-- Bar Chart
-- Monthly Report
-- Export CSV
-- Export PDF
-- Budget Alert
-- Login System
-- Backup Database
+- Add, update, and delete expenses
+- Categorize expenses
+- Store expense records using SQLite
+- Search and filter expenses
+- Sort expense records
+- Calculate total, highest, lowest, and average expenses
+- Pie chart visualization
+- Bar chart visualization
+- Line chart visualization
+- Export expense data to CSV
+- Generate expense reports in PDF
+- Backup and restore database
+- User-friendly Tkinter GUI
 
 ## Technologies Used
 
@@ -24,122 +24,45 @@ A desktop application developed using Python, Tkinter, and SQLite to manage dail
 - Tkinter
 - SQLite
 - Matplotlib
+- CSV
 - ReportLab
-- tkcalendar
-
-## How to Run
-
-1. Install dependencies
-
-pip install matplotlib reportlab tkcalendar
-
-2. Run
-
-python login.py
+- PyInstaller
 
 ## Project Structure
 
-ExpenseTracker/
-│── gui.py
-│── login.py
-│── database.py
-│── expense.db
-│── README.md
-
-## Author
-
-# Smart Expense Tracker
-
-A desktop-based expense management application developed using Python and Tkinter.
-
-## Project Overview
-
-Smart Expense Tracker helps users manage their daily expenses through a simple graphical interface.
-
-Users can add, update, delete, search, and analyze their expenses. The application stores all expense information using SQLite.
-
-## Features
-
-- Add expenses
-- Update expenses
-- Delete expenses
-- Search expenses by category
-- View all expenses
-- Total expense calculation
-- Total record count
-- Highest expense
-- Lowest expense
-- Average expense
-- Pie chart
-- Bar chart
-- Line chart
-- CSV export
-- PDF export
-- Database backup and restore
-- Persistent SQLite database
-- Windows executable (.exe)
-
-## Technologies Used
-
-- Python
-- Tkinter
-- SQLite
-- Matplotlib
-- PyInstaller
-- CSV
-- ReportLab
-
-## Database
-
-The application uses SQLite to store expense information.
-
-### Expenses Table
-
-| Column | Description |
-|---|---|
-| id | Unique expense ID |
-| category | Expense category |
-| amount | Expense amount |
-| date | Expense date |
-| description | Expense details |
-
-## Application Flow
-
 ```text
-User
-  ↓
-Tkinter GUI
-  ↓
-Python Functions
-  ↓
-SQLite Database
-  ↓
-expense.db
-
-
-ExpenseTracker
+Smart-Expense-Tracker/
 │
-├── gui.py
-├── database.py
-├── expense.db
-├── assets
+├── assets/
 │   └── expense_logo.ico
-├── dist
-│   ├── gui.exe
-│   └── expense.db
-└── README.md
+│
+├── charts.py
+├── database.py
+├── export.py
+├── gui.py
+├── gui.spec
+├── validation.py
+├── login.py
+├── main.py
+├── README.md
+└── requirements.txt
 
-how to run 
 
-install
-pip install matplotlib reportlab
-
-run
+How to Run
+1. Clone the repository
+git clone https://github.com/Abhidhone-11/Smart-Expense-Tracker.git
+cd Smart-Expense-Tracker
+2. Install dependencies
+pip install -r requirements.txt
+3. Run the application
 python gui.py
 
 
-Using EXE
+### Then save it.
 
-Open the dist folder and run:
+Run:
 
-gui.exe
+```powershell
+git add README.md
+git commit -m "Improve project README"
+git push
